@@ -1,0 +1,165 @@
+/* GLOBAL RESET & BOX-SIZING */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f2ef;
+}
+
+/* MAIN CONTAINER */
+.login-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT SIDE */
+.login-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background: url("/public/cart.jpg") no-repeat center center/cover;
+}
+
+.left-content {
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  margin-bottom: 20px;
+}
+
+.page-heading {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.illustration {
+  margin-top: 20px;
+}
+
+/* RIGHT SIDE */
+.login-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+/* AUTH CARD */
+.auth-card {
+  background-color: #ffffff;
+  padding: 40px;
+  width: 350px;
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* TITLES */
+.auth-title {
+  color: #0a66c2;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.auth-subtitle {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #0c0b0b;
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.auth-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-form input {
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  min-height: 44px;
+}
+
+.auth-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #e86823;
+  color: white;
+  font-size: 1rem;
+  min-height: 44px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.auth-form button:hover {
+  background-color: #038f0e;
+}
+
+/* TOGGLE TEXT */
+.auth-toggle {
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.auth-toggle .link {
+  color: #0a66c2;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+    height: auto;
+    padding: 0;
+    align-items: center;
+  }
+
+  .login-left {
+    display: none;
+  }
+
+  .login-right {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .auth-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px 20px;
+    box-sizing: border-box;
+  }
+}
